@@ -65,7 +65,7 @@ This structure helps you logically follow Java concepts from fundamentals to adv
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/yourusername/JAVA-Basic-to-Advanced.git
+   git clone https://https://github.com/poornaprajays/Java-basic-to-advanced.git
 
 🤝 Contributing
 
