@@ -1,7 +1,7 @@
 # JAVA Basic to Advanced 🚀
 
 Welcome to the **JAVA Basic to Advanced** repository!  
-This repository is designed to be a complete learning resource for Java — from beginner fundamentals to advanced concepts — with well-documented examples and clear structure. :contentReference[oaicite:0
+This repository is designed to be a complete learning resource for Java — from beginner fundamentals to advanced concepts — with well-documented examples and clear structure. 
 
 ---
 
